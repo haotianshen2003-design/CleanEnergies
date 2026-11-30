@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="forest">#103E36</color>
+    <color name="emerald">#167B63</color>
+    <color name="teal">#29A99B</color>
+    <color name="mint">#A6E3C7</color>
+    <color name="white">#FFFFFF</color>
+    <color name="login_overlay">#8A092B25</color>
+    <color name="input_surface">#EFFFFFFF</color>
+    <color name="text_dark">#17352F</color>
+</resources>

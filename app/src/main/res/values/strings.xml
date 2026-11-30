@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CleanEnergies</string>
+    <string name="username">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="login">LOGIN</string>
+    <string name="slogan">Energía limpia para un futuro mejor</string>
+    <string name="logo_description">Logo de CleanEnergies</string>
+</resources>

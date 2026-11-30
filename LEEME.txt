@@ -1,0 +1,26 @@
+CleanEnergies — Práctica de Android en Kotlin
+
+PROYECTO INDEPENDIENTE: no se debe reemplazar ni renombrar el proyecto First del profesor.
+
+Base didáctica adaptada de First.zip (rama features2627):
+- res/layout/activity_login.xml: ConstraintLayout, guías verticales, TextInputLayout, iconos, botón.
+- res/layout-land/activity_login.xml: distribución horizontal.
+- res/values/styles.xml: estilos extraídos para botones.
+- res/drawable/usericon.xml y keyicon.xml: archivos reutilizados sin cambios.
+- Se evita la carga de imágenes por Internet de First/Login.kt: la fotografía suministrada por el alumno está local, así no necesita conexión.
+
+Recursos propios suministrados:
+- app/src/main/res/drawable-nodpi/login_photo.jpg (foto de Unsplash)
+- app/src/main/res/drawable-nodpi/logo_flaticon.png (logo aportado, dice FREE)
+- app/src/main/res/font/outfit_regular.ttf y outfit_semibold.ttf (Google Fonts)
+- OFL.txt: licencia de la fuente Outfit
+
+Importar desde Android Studio: File > Open > seleccionar esta carpeta.
+Si aparece Trust Project, confía solo si reconoces los archivos.
+Se incluye Gradle Wrapper (gradlew y gradle-wrapper.jar) original del ZIP First.
+No incluye la carpeta .git: crea tu propio repositorio PRIVADO y realiza commits/push cada 30 min de trabajo.
+
+Comprobación práctica en el ordenador del alumno: Gradle Sync, Run, botón Login, flecha de ActionBar, girar pantalla y probar layout-land.
+Los dos archivos .kt son dos Activities en Kotlin (el enunciado pone .java aunque exige Kotlin).
+El login es navegación de demostración, no autentica usuarios.
+Al acabar: hacer el repositorio público y entregar su enlace al aula virtual.
